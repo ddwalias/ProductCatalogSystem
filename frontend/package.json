@@ -16,7 +16,7 @@
     "@opentelemetry/sdk-logs": "^0.213.0",
     "@opentelemetry/semantic-conventions": "^1.40.0",
     "@tanstack/svelte-query": "^6.1.1",
-    "svelte": "^5.39.6",
+    "svelte": "^5.55.7",
     "svelte-dnd-action": "^0.9.69"
   },
   "devDependencies": {
